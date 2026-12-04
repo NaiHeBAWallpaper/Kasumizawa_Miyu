@@ -1,3 +1,5 @@
+![Kasumizawa Miyu wallpaper preview](assets/loading.jpg)
+
 # Kasumizawa Miyu
 
 A Blue Archive web wallpaper for Wallpaper Engine.
